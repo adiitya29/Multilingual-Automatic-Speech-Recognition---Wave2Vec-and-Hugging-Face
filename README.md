@@ -342,22 +342,22 @@ The result is a streamlined experience that bridges advanced machine learning wi
 📸 Platform Preview
 
 1. Landing Page
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/f9efc54e-e00c-4b47-92f0-08f4929666f7" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/3f16542e-9955-4a80-968b-0d9cf4d8d65c" />
 
 2. Working Flow of Project
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/c40bb585-0fb6-4358-a834-841f690db609" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a32b9d5-22d3-480f-bf96-8188d2ced511" />
 
 3. Tools and Technologies Used
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/4992ecc4-93d3-45c1-9501-b93a20b21fc2" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/db2dcb30-d8b0-4386-8e8c-65b0fae797d5" />
 
 4. Gradio Interface for Transcription
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/923b4f41-c0f8-424b-b07d-1e05280118a1" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/25dfd827-7bfc-44e8-b99e-66d7fd624e9c" />
 
 5. Audio Transcription
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/c805ce97-0f07-4148-a647-ea1af1349f40" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/eedbf44c-01d7-4b7c-bdb0-8606b8afd4a8" />
 
 6. Transcription History
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/5a24d3cd-9d5a-4909-8c19-b3e3c742d89e" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/4f743d3e-87ac-4f99-a44e-7d405e7794e4" />
 
 ⸻
 
